@@ -79,3 +79,4 @@ footer.site .nb { white-space: nowrap; }
 @media (max-width: 600px) { .game .shot { aspect-ratio: auto 748 / 896; } }
 .game .body { padding: 18px 24px 22px; display: grid; gap: 8px; }
 @media (min-width: 720px) { .game { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; } }
+.policy pre.license { margin: 0; padding: 16px 18px; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; font: 0.8rem/1.55 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }

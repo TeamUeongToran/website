@@ -64,7 +64,7 @@ footer.site .biz > span:not(:first-child)::before { content: "|"; margin: 0 0.7e
 footer.site .nb { white-space: nowrap; }
 @media (max-width: 640px) { footer.site .biz > span { display: block; } footer.site .biz > span:not(:first-child)::before { content: none; } }
 
-.policy { padding-block: 48px 24px; display: grid; gap: 8px; max-width: 70ch; }
+.policy { padding-block: 48px 24px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; max-width: 70ch; }
 .policy h1 { font-family: var(--font-display); font-weight: 600; font-size: 2rem; margin: 0 0 4px; text-wrap: balance; }
 .policy h2 { font-size: 1.1rem; margin: 26px 0 2px; }
 .policy h3 { font-size: 1rem; margin: 18px 0 0; }
